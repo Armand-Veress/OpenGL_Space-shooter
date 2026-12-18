@@ -1,5 +1,10 @@
 # OpenGL university project following the Universal Rendering Pipeline structure.
 
+## Team members:
+* Anghel Mihai-Alexandru
+* Veress Armand
+
+## Description
 * **Project Objective:** OpenGL implementation of a Real-Time Rendering Pipeline for an asteroid shooting space simulation.
 
 ## Project Overview
@@ -71,7 +76,3 @@ This project is an OpenGL 3.3+ application that demonstrates the core principles
   ```bash
   ./bin/OpenGL_SpaceShooter
   ```
-
-## Team members:
-* Anghel Mihai-Alexandru
-* Veress Armand
